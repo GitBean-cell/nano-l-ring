@@ -28,5 +28,13 @@ app.listen(process.env.PORT, () => {
   console.log(`listening on http://localhost:${process.env.PORT}`);
 });
 
+app.get("/SSH", (req, res) => {
+  res.render("SSH");
+});
+
+app.get("/VM", (req, res) => {
+  res.render("VM");
+});
+
 
 

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include("./partials/head.ejs") %>
+
+  <body>
+    <section class="colorgrey">
+      <pre>
+<div class="line2">
+    <pre>
+Windows PowerShell
+Copyright (C) RoseRainbowChad Corporation. All rights reserved.
+    </pre>
+
+</div>
+<div class="line1">
+
+    <p>PS C:\Users\lukas></p> <p class="yellow">cd</p> <p>.ssh</p>
+</div>
+<div class="line1">
+<p>PS C:\Users\lukas\.ssh></p> <p class="yellow">ls</p> 
+</div>
+    </pre>
+    </section>
+
+    <div class="colorgrey">
+      <pre>
+    Directory: C:\Users\lukas\.ssh
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        02.06.2025     10:16            411 id_ed25519
+-a----        02.06.2025     10:16             98 id_ed25519.pub
+-a----        03.11.2026     14:42           2602 id_rsa
+-a----        03.11.2026     14:42            570 id_rsa.pub
+-a----        25.11.2026     18:46           3345 known_hosts
+-a----        25.11.2026     18:46           2603 known_hosts.old
+</pre
+      >
+    </div>
+    <!-- </pre> -->
+
+    <br />
+
+    <section>
+      <div id="pubkeyWrap">
+        <div class="line2" id="pubkeyCmd">
+          <p>PS C:\Users\lukas\.ssh></p>
+          <p class="yellow">cat</p>
+          <p>.\id_ed25519.pub <br /></p>
+        </div>
+        <div id="pubkey">
+          ssh-ed25519
+          FAKESSHKEYIZnfeFd+FAKESSHKEYPPOBVM2BRi8FAKESSHKEY7DEjoVj7HCF5xcRWZlj4Y
+          lukas@Nokia3310
+        </div>
+      </div>
+      <div id="loginWrap">
+        <div class="line2" id="loginCmd">
+          <p>PS C:\Users\lukas\.ssh></p>
+          <p class="yellow">ssh</p>
+          <p>lukas@10.12.12.106<br /></p>
+        </div>
+        <div>
+          <p>Welcome to Ubuntu 26.04.1 LTS (GNU/Linux 7.0.0-44-generic x86_64)</p>
+       </div>
+        
+      <div class="Linuxwrap">
+          <p class="green">lukas@lukas</p><p>:</p><p class="blue">~</p><p>$ cd .ssh</p><p> </p>
+        </div>
+        <div class="linuxwrapFLEX">
+          <p class="green">lukas@lukas</p><p>:</p><p class="blue">~/.ssh</p><p>$ ls</p><p></p>
+        </div>
+        <div class="AKwrap">
+            authorized_keys
+        </div>
+        <div class="Linuxwrap">
+          <p class="green">lukas@lukas</p><p>:</p><p class="blue">~/.ssh</p><p>$ sudo nano authorized_keys</p><p></p>
+        </div>
+        <div class="CatboxLINUX">
+          <p class="yellow">| V Paste key here V</p>
+          <p id="ssh_key">FAKESSHKEYIZnfeFd+FAKESSHKEYPPOBVM2BRi8FAKESSHKEY7DEjoVj7HCF5xcRWZlj4Y lukas@Nokia3310</p>
+        </div>
+      <div class="Linuxwrap">
+          <p class="green">lukas@lukas</p><p>:</p><p class="blue">~/.ssh</p><p>$</p><p> <span class="cursor"></span></p>
+      </div>
+      
+    </section>
+    <div >
+      <a href="/" class="Clear">Clear</a>
+    </div>
+  </body>
+</html>
