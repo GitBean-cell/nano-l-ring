@@ -17,36 +17,52 @@
         cd /var
         cd www 
         
-        sudo mkdir "(lag prosjekt mappe)"
+        sudo mkdir "lag prosjekt mappe"
         sudo chown user:group mappenavn/
         
         cd mappenavn/
         git init
         branch -M main
         git branch
-        git remote add "(copy html link fra github [code])"
+        git remote add origin main (copy html link fra github [code])
         git pull origin main
-        2
+        
         sudo apt install npm
         npm i
-        nano .env "(kopier inholdet I env filen hit.)"
+        nano .env (kopier inholdet I env filen hit.)
         
-        sudo npm I pm2 -g
+        sudo npm i pm2 -g
         pm2 status
         npm i
         node -v
-        pm2 start app.js –-name mappenavn
+        pm2 start app.js –-name "mappenavn"
         pm2 logs
         
         cd
         cd /etc/nginx
-        npm I argon2
+        sudo npm i argon2
         
         
+
+        <a href="https://www.mongodb.com/docs/v8.0/tutorial/install-mongodb-on-ubuntu/" target="_blank">Install MongoDB Community Edition on Ubuntu - Database Manual v8.0 - MongoDB Docs</a>
         
+            <!-- HVIS du ikke kommer deg på siden, her er det du skal putte in.
+
+        sudo apt-get install gnupg curl
+
+        curl -fsSL https://pgp.mongodb.com/server-8.0.asc | \
+   sudo gpg -o /usr/share/keyrings/mongodb-server-8.0.gpg \
+   --dearmor
+
         
-        <a href="https://www.mongodb.com/docs/v8.0/tutorial/install-mongodb-on-ubuntu/">Install MongoDB Community Edition on Ubuntu - Database Manual v8.0 - MongoDB Docs</a>
-        
+        echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-8.0.gpg ] https://repo.mongodb.org/apt/ubuntu noble/mongodb-org/8.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-8.0.list
+
+
+        sudo apt-get update
+
+
+        sudo apt-get install -y mongodb-org -->
+
         sudo systemctl status mongod
         
         sudo systemctl start mongod

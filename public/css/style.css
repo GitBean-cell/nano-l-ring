@@ -11,6 +11,20 @@
   align-items: center;
 }
 
+#text {
+  background-color: none;
+  border: none;
+  background: none;
+  color: wheat;
+
+}
+#text:focus-visible {
+  outline: none;
+}
+
+input:not {
+  cursor: none;
+}
 
 .navbar a {
   max-width: 0;
